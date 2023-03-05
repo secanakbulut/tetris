@@ -82,6 +82,7 @@ function rotateCW(matrix) {
 function randomPiece() {
   const key = PIECE_KEYS[Math.floor(Math.random() * PIECE_KEYS.length)];
   const def = PIECES[key];
+  // deep copy the shape so rotations do not mutate the template
   const shape = def.shape.map((row) => row.slice());
   return {
     key,

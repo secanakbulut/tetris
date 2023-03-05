@@ -9,8 +9,38 @@
   <div class="wrap">
     <header>
       <h1>tetris</h1>
+      <p class="hint">arrows to move, up to rotate, space to hard drop, p to pause</p>
     </header>
-    <canvas id="board" width="200" height="400"></canvas>
+
+    <div class="game">
+      <canvas id="board" width="200" height="400"></canvas>
+      <aside class="side">
+        <div class="panel">
+          <div class="label">score</div>
+          <div id="score">0</div>
+        </div>
+        <div class="panel">
+          <div class="label">lines</div>
+          <div id="lines">0</div>
+        </div>
+        <div class="panel">
+          <div class="label">level</div>
+          <div id="level">1</div>
+        </div>
+        <div class="panel next">
+          <div class="label">next</div>
+          <canvas id="next" width="80" height="80"></canvas>
+        </div>
+      </aside>
+    </div>
+
+    <div id="overlay" class="overlay hidden">
+      <div class="overlay-box">
+        <div id="overlay-title">paused</div>
+        <div id="overlay-sub" class="sub"></div>
+        <button id="restart" class="hidden">restart</button>
+      </div>
+    </div>
   </div>
 
   <script src="pieces.js"></script>
