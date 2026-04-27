@@ -1,5 +1,7 @@
 # tetris
 
+![](docs/screenshot.png)
+
 tetris in a browser canvas. ten by twenty grid, the seven standard pieces, line clears, levels that speed up. nothing fancy.
 
 i wrote it over a couple of evenings because i wanted to see how clean a tetris loop could be without a framework. ended up smaller than i expected.
